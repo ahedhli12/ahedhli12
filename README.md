@@ -2,7 +2,7 @@
 
 Choose your course to find the starter repository for your assignment. Follow the directions in Blackboard Ultra for your section.
 
-[CMP 131](#cmp-131--python-programming) · [CMP 262](#cmp-262--data-science-programming) · [CMP 129](#cmp-129--computer-science-ii)
+[CMP 131](#cmp-131--python-programming) · [CMP 262](#cmp-262--data-science-programming) · [CMP 129](#cmp-129--computer-science-ii) · [CMP 128](#cmp-128--computer-science-i)
 
 ## CMP 131 · Python Programming
 
@@ -65,3 +65,19 @@ Choose your course to find the starter repository for your assignment. Follow th
 ### Team challenge
 
 - [Array Team Challenge](https://github.com/ahedhli12/CMP129-Array-Team-Challenge)
+
+## CMP 128 · Computer Science I
+
+| Week | Starter repositories |
+| --- | --- |
+| 2–3 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-02--03-Lab-01) |
+| 4–5 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-04--05-Lab-01) |
+| 6–7 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-06--07-Lab-01) · [Lab 2](https://github.com/ahedhli12/CMP128-Week-06--07-Lab-02) |
+| 8–9 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-08--09-Lab-01) · [Lab 2](https://github.com/ahedhli12/CMP128-Week-08--09-Lab-02) |
+| 10–11 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-10--11-Lab-01) |
+| 12–13 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-12--13-Lab-01) · [Lab 2](https://github.com/ahedhli12/CMP128-Week-12--13-Lab-02) |
+| 14–15 | [Lab 1](https://github.com/ahedhli12/CMP128-Week-14--15-Lab-01) |
+
+### Honors starter
+
+- [Honors JavaFX Starter](https://github.com/ahedhli12/CMP128-Honors-JavaFX-Starter)
