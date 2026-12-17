@@ -2,7 +2,7 @@
 
 Choose your course to find the starter repository for your assignment. Follow the directions in Blackboard Ultra for your section.
 
-[CMP 128](#cmp-128--computer-science-i) · [CMP 129](#cmp-129--computer-science-ii) · [CMP 131](#cmp-131--python-programming) · [CMP 262](#cmp-262--data-science-programming)
+[CMP 128](#cmp-128--computer-science-i) · [CMP 129](#cmp-129--computer-science-ii) · [CMP 131](#cmp-131--python-programming) · [CMP 241](#cmp-241--database-programming-sql) · [CMP 262](#cmp-262--data-science-programming)
 
 ## CMP 128 · Computer Science I
 
@@ -60,6 +60,22 @@ Choose your course to find the starter repository for your assignment. Follow th
 - [Project 3 · Turtle Graphics](https://github.com/ahedhli12/CMP131-Turtle-Graphic-Project-3)
 - [Rogue AI Challenge](https://github.com/ahedhli12/CMP131-Rogue-AI-Challenge)
 - [AI Escape Room Challenge](https://github.com/ahedhli12/CMP131-AI-Escape-Room-Challenge)
+
+## CMP 241 · Database Programming (SQL)
+
+### Before Lab 1
+
+- [CCM Server and VS Code Setup Practice](https://github.com/ahedhli12/CMP241-Lab-Setup-Practice) (ungraded)
+
+| Module | Starter repository |
+| --- | --- |
+| 4 · Table Creation | [Lab 1](https://github.com/ahedhli12/CMP241-Module-04-Table-Creation-Lab-01) |
+| 5 · Data Creation and Queries | [Lab 2](https://github.com/ahedhli12/CMP241-Module-05-Data-Creation-and-Queries-Lab-02) |
+| 6 · Single Table Queries I | [Lab 3](https://github.com/ahedhli12/CMP241-Module-06-Single-Table-Queries-I-Lab-03) |
+| 8 · Multiple Table Queries I | [Lab 4](https://github.com/ahedhli12/CMP241-Module-08-Multiple-Table-Queries-I-Lab-04) |
+| 9 · Multiple Table Queries II | [Lab 5](https://github.com/ahedhli12/CMP241-Module-09-Multiple-Table-Queries-II-Lab-05) |
+| 10 · Data Modification | [Lab 6](https://github.com/ahedhli12/CMP241-Module-10-Data-Modification-Lab-06) |
+| 12 · Programming I (MySQL) | [Lab 7](https://github.com/ahedhli12/CMP241-Module-12-Programming-I-MySQL-Lab-07) |
 
 ## CMP 262 · Data Science Programming
 
